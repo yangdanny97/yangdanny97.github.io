@@ -53,6 +53,11 @@ layout: default
         font-size: 2rem;
     }
 
+    .saved_copy img {
+        max-width: 100%;
+        height: auto;
+    }
+
     .post_title {
         font-size: 2.25rem;
     }
@@ -65,6 +70,13 @@ layout: default
             This blog post is published on another site:
             <a href="{{ page.external_url }}">{{ page.external_url }}</a>
         </div>
+        {% assign saved_copy = content | strip %}
+        {% if saved_copy != "" %}
+        <hr>
+        <div class="post saved_copy">
+            {% include anchor_headings.html html=content anchorBody="#" %}
+        </div>
+        {% endif %}
         {% else %}
         <div class="meta post">{{ page.date | date_to_string }} - {{ content | number_of_words }} words - {{ content |
             number_of_words | divided_by: 200 }} minute read -
