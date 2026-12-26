@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Did New Trash Cans Reduce Littering in Long Island City?"
-description: "Do new trash cans make an impact on littering in Long Island City? Where should new trash cans be installed next?"
+description: "Do new trash cans reduce littering in Long Island City? Where should new trash cans be installed next?"
 date: 2026-12-24
 category: "Vis"
 tag: "Technical"
@@ -13,8 +13,10 @@ In August 2026, the Long Island City Partnership (which runs the local business 
 
 In this blog post, I use publicly available data to try and answer the following questions:
 
-- Did the new trash cans make an impact on littering?
+- Did the new trash cans reduce littering?
 - Where should new trash cans be installed in the future?
+
+<!-- more -->
 
 To set the stage, here is a map of Long Island City, with the new and existing trash cans marked. As you can see, most trash cans in the neighborhood are located along 3 corridors: Vernon Blvd, Jackson Ave, and Queens Plaza.
 
@@ -30,7 +32,7 @@ The specific datasets for this analysis are linked here:
 - [NYC open data: 311 complaints](https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9/about_data)
 - [NYC open data: DSNY litter basket inventory](https://data.cityofnewyork.us/Environment/DSNY-Litter-Basket-Inventory/8znf-7b2c/about_data)
 
-# Did the new trash cans make an impact on littering?
+# Did the new trash cans reduce littering?
 
 This question looks simple but is actually quite tricky to answer, because of one main reason: there isn't a single measure for "amount of littering".
 
@@ -69,7 +71,7 @@ I could go even further with these density rasters by subtracting the two raster
 
 <br/>
 
-Therefore, the answer to the original question of "Did the new trash cans make an impact on littering?" is that the very limited data we have seems to support it, but there is too much noise to say for sure.
+Therefore, the answer to the original question of "Did the new trash cans reduce littering?" is that the very limited data we have seems to support it, but there is too much noise to say for sure.
 
 # Where should new trash cans be installed in the future?
 
@@ -77,7 +79,7 @@ Looking at the maps from the previous section, we can see that hotspots do not a
 
 One way to determine where to put additional trash cans is to see which places have high 311 complaints but no existing trash cans.
 
-Below is a map that makes those hotspots clear. Using the 311 density distribution from September to November 2026, I took top 10% of the nonzero values and carved out a 100ft radius around all existing trash cans.
+Below is a map that makes those hotspots clear. Using the 311 density distribution from September to November 2026, I took the top 10% of the nonzero values and carved out a 100ft radius around all existing trash cans.
 
 <p align="center">
   <img height="500" src="https://yangdanny97.github.io/misc/trash_cans/proposed.png">
