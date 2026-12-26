@@ -69,8 +69,6 @@ I could go even further with these density rasters by subtracting the two raster
 
 </details>
 
-<br/>
-
 Therefore, the answer to the original question of "Did the new trash cans reduce littering?" is that the very limited data we have seems to support it, but there is too much noise to say for sure.
 
 # Where should new trash cans be installed in the future?
